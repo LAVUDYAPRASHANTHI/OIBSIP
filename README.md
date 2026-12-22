@@ -1,2 +1,2 @@
-# OIBSIP1
+# OIBSIP
 Oasis Infobyte Internship Projects
